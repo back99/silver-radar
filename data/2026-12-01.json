@@ -1,0 +1,67 @@
+[
+ {
+  "region": "japan",
+  "query": "介護 DX 新規",
+  "title": "訪問介護「新規ムリ」特養「空床でも未稼働」 人手不足で家族に負担 - 日本経済新聞",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaFpWUHNNRzFCZE5DVGpwdzJuSzY1S3pURUh2V3VTMWJLSW5IWEIzUTd2MHlMQkFxbFM3N2FSbjlQN19PS3ZWOGNsdTJhMzB0Mkc2a1dVd3lJV1FFTHlqWndONG5mVGM0YWw5Rg?oc=5",
+  "source": "日本経済新聞",
+  "published": "2026-11-30T20:00:00+00:00",
+  "index": 2,
+  "relevance": 8,
+  "category": "정책/규제",
+  "summary": "일본의 방문요양 및 특별양로원에서 심각한 인력 부족으로 신규 수용 중단 및 기존 시설도 미가동 상태. 가족 부담 급증.",
+  "korea_gap": "한국도 요양보호사 부족이 심각하지만, 아직 시설 미가동 사태까지 진행되지 않은 상태로 선제적 대체 서비스 모델(원격 케어, AI 보조 시스템 등) 개발 기회"
+ },
+ {
+  "region": "korea",
+  "query": "시니어 헬스케어 AI 스타트업",
+  "title": "픽셀로, 생활권으로 들어가는 AI 건강관리…강원서 시니어 헬스케어 솔루션 공개 - 벤처스퀘어",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lcThPNmItcHgxbGVYZUNsSVEweEJwNWFTSlJmVGxGOVVDRVlQZFIzM0FkeVdvUFhyV3k4Vjk2Q3N4RlVOQmYxS0hYN2VyZzA?oc=5",
+  "source": "벤처스퀘어",
+  "published": "2026-11-30T12:16:05+00:00",
+  "index": 7,
+  "relevance": 7,
+  "category": "기술",
+  "summary": "픽셀로가 생활권 중심의 AI 건강관리 솔루션을 강원 지역에서 공개했다. 주거 지역 내 시니어 헬스케어를 모니터링하는 프록시미티 기반 모델이다.",
+  "korea_gap": "한국 스타트업도 개발 중이나 북미/유럽의 성숙한 AI 헬스 모니터링 플랫폼 수준과 비교해 시장검증 및 확대 가능성 재점검 필요."
+ },
+ {
+  "region": "north_america",
+  "query": "aging in place technology",
+  "title": "Telehealth and Digital Health Tools Help Older Adults Age in Place - Telehealth.org",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW9jeUQ3MmNLYUJrbjlPc3ZMZlhVSXhyODZUeW91SUlhWnRJX0ZZcEdINTZOSUgzRG5rOXV1MWh5NkdZWDBoLUFsZEpmZzdTelZBM1pjdmpzS1k3Rk1XSFdyOFo3eU41QmZDMDUyT2hIMmFaYUozYzRFMFMxN2NERE9TMmMxTGNxQ0VUMm0yQUFNT1k1LTFEVVRhVQ?oc=5",
+  "source": "Telehealth.org",
+  "published": "2026-11-30T09:00:00+00:00",
+  "index": 0,
+  "relevance": 7,
+  "category": "기술",
+  "summary": "원격 의료 및 디지털 헬스 도구가 노인들의 재택 에이징(aging in place) 실현을 가능하게 하고 있으며, 이는 기존 요양시설 중심에서 벗어나는 새로운 케어 모델을 제시한다. 북미에서 의료접근성 개선과 비용 절감을 동시에 달성하는 검증된 솔루션이다.",
+  "korea_gap": "한국은 원격의료 규제로 인해 도입이 제한적이지만, 디지털 헬스 플랫폼의 비의료 콘텐츠 영역에서 창업 기회가 존재한다."
+ },
+ {
+  "region": "korea",
+  "query": "AI 안부전화 돌봄",
+  "title": "동대문구, AI 안부전화·현장 돌봄 연계…‘2026 조직혁신대상’ 장려상:시대일보 - 시대일보",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wWWJ4TWxfdnpCZFZsLTlud21YX3pUaVNmWkhQZ0xPOEZhdVo0OURKOXVYSG0wNThmNU9tSkhmOHIyalJfdGM3RlRubEJKNEpheGE5QXJnRFVLOThfellpbGpaOVA1cVXSAWdBVV95cUxPMFlieE1sX3Z6QmRWbC05bndtWF96VGlTZlpIUGdMTzhGYXVaNDlESjl1WEhtMDU4ZjVPbUpIZjhyMmpSX3RjN0ZUbmxCSjRKYXhhOUFyZ0RVSzk4X3pZaWxqWjlQNXFV?oc=5",
+  "source": "시대일보",
+  "published": "2026-11-30T14:48:38+00:00",
+  "index": 6,
+  "relevance": 6,
+  "category": "비즈니스모델",
+  "summary": "동대문구에서 AI 안부전화와 현장 돌봄을 연계한 고령자 관리 모델을 추진하고 있다. 기술과 오프라인 돌봄 서비스의 하이브리드 운영 사례다.",
+  "korea_gap": "한국에서도 추진 중인 모델이나 고도화 및 민간 사업화 가능성은 확인 필요."
+ },
+ {
+  "region": "japan",
+  "query": "見守りサービス",
+  "title": "【大田区】高齢者のヒートショック対策と見守りサービス｜冬の入浴事故・餅の窒息を防ぐ方法 - 選挙ドットコム",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wT2VWY2ZZSVQzZlRJODFVcUstOXY5QVNiUW94QWhNeXRwb0FmWVA0UjQ1aUNocEtCc1NnRm42X2pmcGs4TGRKLXc4LTJMbXNHaEQzOThCQkhyNFp3SVlN?oc=5",
+  "source": "選挙ドットコム",
+  "published": "2026-12-01T08:06:11+00:00",
+  "index": 0,
+  "relevance": 5,
+  "category": "정책/규제",
+  "summary": "대田区에서 겨울철 고령자 열충격 대책과 함께 보안 서비스를 연계한 사례 소개. 입욕사고와 모치 질식 예방 방법 제시.",
+  "korea_gap": "입욕사고 예방 보안 서비스 모델이 한국에서 얼마나 체계화되어 있는지 확인 필요"
+ }
+]
