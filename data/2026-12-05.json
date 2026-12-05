@@ -1,0 +1,67 @@
+[
+ {
+  "region": "north_america",
+  "query": "eldercare app launch",
+  "title": "Roger Healthcare aims to alleviate the elder care staffing shortage with AI platform - PEI Private Equity",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT21CR1JWQlBmU0g0ZHUtb2ZhVlNnZ0ozZXlSOGtUVVd6a2V4TV8zVXNYbmJTTEhDN0lDejR0dUtvN2w1cTZZelA2WmdabEJpWW0tS1lyV1dLVWc1RGNjRnl4eFdvUzhONlVreWZmSjdQTG1ZQkVrNE9BYkZkNkNLNS1vQVg4clJPVUwwZ2xRTjVDMjhSS1JhLWlTQ3NoOHlhQjNqNU9VdHBFTjhocVRBLXg2MERIeDVyYjhRazJIbjJhM1NTMVQ4?oc=5",
+  "source": "PEI Private Equity",
+  "published": "2026-12-04T14:39:46+00:00",
+  "index": 1,
+  "relevance": 8,
+  "category": "비즈니스모델",
+  "summary": "Roger Healthcare는 AI 플랫폼으로 북미의 심각한 요양보호사 인력난을 해결하는 모델을 제시하고 있다. 자동화된 스케줄링과 AI 기반 업무 관리로 요양 서비스의 효율성을 높이는 새로운 접근법.",
+  "korea_gap": "한국도 유사한 요양보호사 부족 문제가 있지만, AI 기반 플랫폼을 통한 체계적 인력관리 솔루션은 아직 미흡함"
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "[영상] AI로 여는 돌봄의 미래…'2026 AgeTech 세미나' 개최 - 전자신문",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSUC1sY2NyQVZGc1lleEszTUg2Z2t0dFctcjlSa3czYUF2S1JjSGtadzlpZTg4YmY0NUJXSHRWaGFBcXM4YWtvYVBDSVZqUQ?oc=5",
+  "source": "전자신문",
+  "published": "2026-12-04T07:18:07+00:00",
+  "index": 3,
+  "relevance": 7,
+  "category": "기술",
+  "summary": "'2026 AgeTech 세미나'에서 AI 기반 돌봄 솔루션의 미래 방향을 논의했다. 한국에서 에이지테크 분야 기술 혁신의 움직임을 보여준다.",
+  "korea_gap": "한국에서도 에이지테크 세미나가 열리고 있으나, AI 돌봄의 실제 상용화 모델 검증 필요."
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "AI로 여는 초고령사회 돌봄의 미래…'2026 에이지테크 세미나' 성황리 개최 - 전자신문",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GUkJOdXlLWkVtXzFQQ0ZJVEU4RzJsNTN0bkNDZ0VkYzI2ZXJ2Ym5XWnpiSFFGUlBzc3lIUEswUElweUNZQ3FjSTh6Z0l1QQ?oc=5",
+  "source": "전자신문",
+  "published": "2026-12-04T07:00:00+00:00",
+  "index": 4,
+  "relevance": 7,
+  "category": "기술",
+  "summary": "초고령사회 대비 AI 기반 돌봄 모델이 주요 화두로 부상했으며, 2026 에이지테크 세미나가 성황리에 개최되었다. 한국 시니어 돌봄 시장의 AI 전환 속도를 반영한다.",
+  "korea_gap": "한국에서도 AI 돌봄 논의 확대 중이나, 일본·북미·유럽의 구체적 AI 돌봄 비즈니스 모델 적용 현황은 불명확."
+ },
+ {
+  "region": "korea",
+  "query": "시니어 스타트업 투자",
+  "title": "KB금융, AI·시니어케어 스타트업 11개사 선정…고객 초청 크리스마스 공연까지 - 데일리팝",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00Q0VHRzlKb2hCelRiVjctUmR0ZWdtVWw2WnpPajNLNVRlN2JwQmtjWGg4bDAybHRlRlZmTDJHLTZwTWkzREdwcEk5YW9YNzZSdDVPMkdvblp3N1VTUldfWnNZQzhaMWdY?oc=5",
+  "source": "데일리팝",
+  "published": "2026-12-05T02:12:00+00:00",
+  "index": 0,
+  "relevance": 6,
+  "category": "투자/M&A",
+  "summary": "KB금융이 AI·시니어케어 스타트업 11개사를 선정해 지원하는 'KB스타터스' 프로그램을 운영 중이다. 선정 기업들에 대한 구체적인 비즈니스 모델 정보는 부족하지만, 시니어케어 분야 투자 활성화를 보여주는 신호다.",
+  "korea_gap": "한국에서도 대형 금융사의 시니어 스타트업 지원이 시작되고 있으나, 구체적 모델 검증은 필요함."
+ },
+ {
+  "region": "korea",
+  "query": "시니어 스타트업 투자",
+  "title": "KB금융, 'KB스타터스' 혁신기업 11곳 추가 선발 - PRESS9",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qYXZObktUQlhEb3B3TjQycjNBQ1dwREw0UmtnSTBzTjQwWGVHdkNsZ0l2bFB1VE1TX1dNMEZHTUZEVmJQSnVNbzQ2TC1EWW9teU5WeGJfc05XMXl1SWlxVkZjVHpaQQ?oc=5",
+  "source": "PRESS9",
+  "published": "2026-12-04T12:09:35+00:00",
+  "index": 1,
+  "relevance": 5,
+  "category": "투자/M&A",
+  "summary": "KB금융이 'KB스타터스' 프로그램의 11개 혁신기업을 추가 선발했다는 보도다. 투자 규모나 선정 기업의 구체적 사업 내용은 미상이다.",
+  "korea_gap": "한국 시니어 스타트업 에코시스템 성장 중이나, 글로벌 모델과의 차별성 미확인."
+ }
+]
