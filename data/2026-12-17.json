@@ -1,0 +1,54 @@
+[
+ {
+  "region": "japan",
+  "query": "見守りサービス",
+  "title": "【藤沢市】湘南国際アカデミー、AI見守り「iSure」実証実験の受入事業所を募集 - 湘南人",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WOGtiT2tHQ0F6U3JkTm5qc1dyM01NYVRBUzg3TWx2cWpNdllWLVBLRERoWXFhcWcxdVBWNU96MVNvSElhUFZ5M1JWN2NxeGpqTGtXbHM4SWNHRVJwcTE2em10RQ?oc=5",
+  "source": "湘南人",
+  "published": "2026-12-16T08:59:04+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "기술",
+  "summary": "AI 기반 실시간 모니터링 솔루션 'iSure'가 요양시설·돌봄 사업소 대상 실증 실험을 진행 중이며, 사업 참여처를 모집하고 있다. 일본의 인력 부족 문제 해결을 위한 돌봄용 AI 비전 시스템으로, 낙상·배회 감지 등 위험 상황 자동 감지 기능을 갖추고 있다.",
+  "korea_gap": "한국에서 요양시설용 AI 견守 솔루션은 초기 단계이며, 'iSure' 같은 고도화된 실증 모델은 아직 미확립 상태로 보임."
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "건강 측정·인지훈련 한곳에서…부산 복지관에 에이지테크 거점 - 직썰",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNnRCVWw4NTRHVi1QUHZId1BnQUcyMFZSLUhZUm10UEI2VHRxRGR6NVdTcXBaR1NRQUw4SktWU3prYTBnV0tPYy1JQ3BOT19YM3R3MDBvb0lWMjJERHdBY2ZaUUdSTW1T0gFsQVVfeXFMUHNGSGxXbEhOYURaVUZQY0tFS2VrNGRpcUw0LW9wQUlPb05EczdCX2NsRVcyVHFzcEwyT014M1dhNzFFMmt3eHJuYWduejZZZ082UXpmcU9tekVlcUlWLTRIaHZFNloyOTZNTlR3?oc=5",
+  "source": "직썰",
+  "published": "2026-12-16T04:57:20+00:00",
+  "index": 1,
+  "relevance": 7,
+  "category": "기술",
+  "summary": "부산 복지관에 건강 측정·인지훈련을 통합 제공하는 에이지테크 거점이 구축됐다. 헬스모니터링과 인지기능 훈련을 한 플랫폼에서 제공하는 통합형 서비스 모델이다.",
+  "korea_gap": "한국에서도 개별 솔루션은 존재하나, 통합 에이지테크 거점 운영 모델은 아직 초기 단계"
+ },
+ {
+  "region": "korea",
+  "query": "고령자 신규 서비스",
+  "title": "사코주 8,307동·29만 호… 등록 재고는 정체, 96%는 유료노인홈과 겹친다 - 고령자주택신문",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85VmxGdmxqclZWcTJ6UUhoS2xib1hIazdHcTdtOWFlbVo0WnVyMGJOSndITkY4S0VyVTBTQVRtS3VXT3JzT3pGakFYc0hyU1FFSG5lN2UwdFE1STdGTEY3MHAwMnllNkJNZm9pZE1ubktHdw?oc=5",
+  "source": "고령자주택신문",
+  "published": "2026-12-16T02:33:18+00:00",
+  "index": 2,
+  "relevance": 6,
+  "category": "시장데이터",
+  "summary": "미국 유료노인홈 재고 규모와 시장 포화도가 공개됐다. 유료노인홈 시장의 공급 과잉 현상과 경쟁 심화 추세를 보여준다.",
+  "korea_gap": "한국의 고급형 노인주거시설 시장규모는 미국 대비 상대적으로 미성숙하며, 같은 포화도 도달까지 시간 여유 있음"
+ },
+ {
+  "region": "europe",
+  "query": "agetech startup Europe funding",
+  "title": "Oxford startup Amorphous raises US$2.3m for healthcare AI platform - Health Tech World",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkZfVDNqbWFPU0FHSnBWdnRraklIREdOYjNHZEoxV0tocl9IN1VWZHg0Qm95N2pPTHFmWVFYb0FKdlB5QndCeFJCcUtYTW12ZzZyeDZuQ3ZXOXJlc0Y0Nl9SeFZtMXVzdHRfbzRhZjM4dDUzZmxxWEpFY2pxRzZCT1lPRXJzZzJpdWduak9MQUpMQXZGbm9INGE3Q0E?oc=5",
+  "source": "Health Tech World",
+  "published": "2026-12-16T09:04:39+00:00",
+  "index": 0,
+  "relevance": 6,
+  "category": "기술",
+  "summary": "옥스포드 스타트업 Amorphous가 헬스케어 AI 플랫폼으로 $2.3M 투자를 유치했다. 의료 AI 기술의 B2B 플랫폼이지만 고령층 대상 특화 여부가 불명확하다.",
+  "korea_gap": "의료 AI는 한국에서도 개발 중이지만, 시니어 케어 특화 헬스케어 AI 플랫폼의 사업화 사례는 제한적."
+ }
+]
