@@ -1,0 +1,54 @@
+[
+ {
+  "region": "korea",
+  "query": "AI 안부전화 돌봄",
+  "title": "AI가 먼저 전화해 안부 묻는다…옴니스토리, '기억하는 AI'로 돌봄·콘텐츠 공략 - 머니투데이",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9paDViTGExbHcwTUZocVh3ZTBHSkdsYUUwSFlDOUN3U09MX19ZRWNkcjY2Wnd0d2J2YUxCc1pIR1U0MlIzTnpqY0FsWHpmanhqZ0p3elUtWnB2cE5lMGtmLVNyRWE4Y1JFamfSAW9BVV95cUxOamNMZXhXZEVRTm82SFBBbUNVSHN6MHVjaDNrNXh1ZmRpMkhLdGdULVlMUFF5M2dFWUlUTk1vRW1nVXVPNDdpZjlobDc3ZExoeU9NakdMNko5dFhIMzN2RVJHUnk3NmViV1U1YVVoU2M?oc=5",
+  "source": "머니투데이",
+  "published": "2026-12-18T16:30:39+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "비즈니스모델",
+  "summary": "옴니스토리가 개인정보를 학습한 AI가 주동적으로 시니어에게 전화하는 돌봄·콘텐츠 서비스를 출시했다. 기존 수동형 헬스케어를 넘어 프로액티브 AI 돌봄 모델로 차별화하고 있다.",
+  "korea_gap": "초기 단계이며, 국내 유사 서비스는 대부분 반응형 챗봇 중심. 주동형 AI 돌봄은 미개척 영역."
+ },
+ {
+  "region": "japan",
+  "query": "シニア向け 新サービス",
+  "title": "KB国民銀行、シニア向け「KBヘルスケアサービス」提供開始 - 디지털투데이",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY01ta0h5VnNqVmNQaGVCNXN0OEZjWWUyOU9PQVZkdzlNN205akpkNVMtaHdFNjdIRWI4VHdGMHd1LTJXdnlSYlIyMHE0SnpvTDVUVmZfcV82ak1xejExZ0dJbDh6RkZoeXYyYXh4TGlkc096RGRJb0pVNWt5M2w5TWN3N2RxS0ZKUkg2LTZEM0t4ekNDdjFaeGRtcG9HY2U5RktjUDJrUlpHbFA4TUJlWGRBWTltQmtNa2pYbl9qZFp5TzRHSjE4bGlxSDhldw?oc=5",
+  "source": "디지털투데이",
+  "published": "2026-12-18T01:04:38+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "비즈니스모델",
+  "summary": "KB국민은행이 헬스케어 서비스를 시니어 고객층에 특화된 종합 패키지로 출시했으며, 금융기관의 헬스케어 통합 서비스 모델을 선도하고 있다. 의료·건강관리·금융 서비스의 원스톱 플랫폼화는 고령층 고객 충성도 강화와 새로운 수익원 창출의 기회를 보여준다.",
+  "korea_gap": "국내 금융권도 시니어 고객 맞춤 서비스를 제공하나, 헬스케어와의 통합형 플랫폼은 시작 단계이며 일본의 종합적 접근 방식은 아직 모델링 기회 존재."
+ },
+ {
+  "region": "korea",
+  "query": "시니어 돌봄 앱",
+  "title": "병원 예약에 간병인 지원까지…KB국민은행, 뱅킹앱으로 시니어 공략 - 아이티데일리",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcWlYOHdaRGMza2VJSFU2Wl9TN3lQeElUck9wck1rNzE0Q2g1X0RKM0ZXLU1FNnltZUJId1NXNGFwQWdpMDdKNWY0VEdRQXhYQTFuU05HZkYzX3phdzlzdzhXNFp6MkpF?oc=5",
+  "source": "아이티데일리",
+  "published": "2026-12-18T01:19:10+00:00",
+  "index": 5,
+  "relevance": 7,
+  "category": "비즈니스모델",
+  "summary": "KB국민은행이 모바일뱅킹앱에 병원예약, 간병인매칭 등 헬스케어 통합 서비스를 추가해 시니어 고객층을 타겟하고 있다. 금융사 주도의 O2O 헬스케어 플랫폼 전환 사례다.",
+  "korea_gap": "금융권의 시니어 헬스케어 통합 플랫폼은 초기 단계이며, 미국·일본의 헬스케어 금융통합 모델과는 아직 격차가 있음."
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "개금종합사회복지관, 에이지테크 기반 건강돌봄 플랫폼 개소 - 웹이코노미",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpT1o2V0FvZ3B4TzFfTUREaWlZLWtEd3pjRnhxVGJReVE1cE1yZkRtUk85T18ydHExNVh2LWZwWlRkZV9DWFhNT1VPZVFKVHg3ZDlaUlJ4WGhHbkRtOWR6WWRuVERLZmVsNTNraHEtbFhBZw?oc=5",
+  "source": "웹이코노미",
+  "published": "2026-12-18T09:58:48+00:00",
+  "index": 1,
+  "relevance": 5,
+  "category": "기술",
+  "summary": "부산 개금종합사회복지관이 에이지테크 플랫폼을 개소하고 있다. 공공복지 기관 주도의 디지털 돌봄 인프라 구축 사례다.",
+  "korea_gap": "공공복지 중심의 에이지테크 도입은 진행 중이나, 민간 비즈니스 모델과의 연계는 미약함."
+ }
+]
