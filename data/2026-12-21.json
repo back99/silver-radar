@@ -1,0 +1,28 @@
+[
+ {
+  "region": "japan",
+  "query": "ヘルスケア AI スタートアップ",
+  "title": "「この指とまれ！」Rhelixaと名古屋大学とSTATION Aiのコラボで実現、東海エリアのヘルスケア領域における地域課題解決と経済的自立を実現する体制を構築 - www.tv-tokyo.co.jp",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vWXZPd1B2SVBGdVlsX1FtVzZNQVNMUGhJSDdwanNWNXVxT3RQZXIycjJ6czNmRUxYRHp1aTlPYVE3ckljNl9LUG1UZmFQOFd3dXZEd1NWLUNYS2dzV2poTlhFRkdqWGlrQm1tQ2xn?oc=5",
+  "source": "www.tv-tokyo.co.jp",
+  "published": "2026-12-20T20:52:12+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "비즈니스모델",
+  "summary": "Rhelixa, 명고야 대학, STATION AI가 협력하여 동해 지역의 헬스케어 영역에서 지역 과제 해결과 경제적 자립을 동시에 추구하는 B2B2C 생태계를 구축했다. 대학·AI 기술·지역 연계형 헬스케어 사업 모델로 고령화 지역의 의료 접근성 개선과 수익성을 결합한 새로운 접근법을 제시한다.",
+  "korea_gap": "한국의 시니어 헬스케어는 주로 의료기관·보험사 중심이며, 대학-AI-지역사회의 삼각협력형 사업 운영모델은 아직 체계화되지 않은 상태로 보임."
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "개금종합사회복지관, ‘에이지테크 기반 건강돌봄 플랫폼’ 개소 - 영남신문",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdzdpZU4tM29VbEFZNUItUkpReHVILUs5MGp5dUdCb29wNVUzQkVJeTVRdU4wTVNIYmYwRjNlVWN4NEF1TEEzSXNXMmRTMmFiQzBwRldNcjZaVzE5OEZWb3ItM29OQktwNjByRHFB?oc=5",
+  "source": "영남신문",
+  "published": "2026-12-20T03:58:22+00:00",
+  "index": 1,
+  "relevance": 6,
+  "category": "기술",
+  "summary": "에이지테크 기반 건강돌봄 플랫폼이 사회복지관에 개소되었다. 디지털 헬스케어와 고령자 돌봄의 결합 모델이 한국에서도 실제 시행되고 있음을 보여준다.",
+  "korea_gap": "한국에서도 에이지테크 플랫폼 도입이 시작되고 있으나, 아직 초기 단계이고 B2C 확산은 미흡한 상태."
+ }
+]
