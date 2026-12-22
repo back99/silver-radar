@@ -1,0 +1,28 @@
+[
+ {
+  "region": "korea",
+  "query": "AI 안부전화 돌봄",
+  "title": "AI가 안부 전화 걸고 기억력 살핀다…치매 조기 발견에 나선 디지털 기술 - 동아일보",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MaUpheF9wZFY3X01xSl9KY0E3V3ZiVTR0T2lMNGRrcUMweEt3MXhhYXp0eXF5YXBnc1hsVmJ3aDV0eFRoMGg0RkIxeG5QZHVoTjhKVzI5NzVEdWxkbmY0bXAtakQ5QTF3SkRpUzlxam9qT0hMTlHSAWZBVV95cUxPUGpjTXVlNHo0Tl9YcGxveU9uRWZKcGhBUldIZ2QxdjlVSjdkTUIyQmNIc1l4ajJFWnBINml2WURjcC1FbmxMVDdVZjUyZFJVV3k4QVh3WFpyRzFlT3Q0eGVkSHdlRnc?oc=5",
+  "source": "동아일보",
+  "published": "2026-12-21T03:02:50+00:00",
+  "index": 1,
+  "relevance": 8,
+  "category": "기술",
+  "summary": "AI 기반 안부 전화 및 인지 기능 평가를 통한 치매 조기 발견 솔루션이 시장에 등장하고 있다. 원격 모니터링과 조기 진단을 결합한 새로운 형태의 헬스테크 모델로 주목할 만하다.",
+  "korea_gap": "확인 필요 - 일본·북미에서는 AI 기반 인지기능 스크리닝 서비스(예: Birdie, CognitionLabs 유형)가 상용화됨. 한국 시장에서의 유사 서비스 현황 파악 필요."
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "부산시와 부산테크노파크, ‘에이지테크 건강돌봄 플랫폼’ 개소식 개최 - 국제신문",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX21ydjVoSzREdEhiSnBvRlpEZ2ZyOGdhZG1PelBfN0hiR0U2MEhMMDItYUU1MG5JZ1Y5c1lFR2lCSVlOWFNUUDNub0dLVThyV0wtRHZxYkpXRjJIaG1WODVra3Z6WXRUYU5FdnhjQlU4LWxFUTFVQk10UkNmb1hRT1NKTGJJQmJWUU1aSzNn?oc=5",
+  "source": "국제신문",
+  "published": "2026-12-21T10:06:00+00:00",
+  "index": 0,
+  "relevance": 5,
+  "category": "정책/규제",
+  "summary": "부산시가 에이지테크 건강돌봄 플랫폼을 개소하며 공공 차원의 디지털 헬스케어 인프라 구축을 추진 중이다. 기존 복지정책 차원의 플랫폼 개소 소식으로 보이며 구체적인 비즈니스 모델 차용 가능성은 제한적이다.",
+  "korea_gap": "한국에서도 정부·지자체 중심 디지털 헬스케어 사업이 진행 중으로, 민간 창업 기회보다는 공공 사업 성격이 강함."
+ }
+]
