@@ -1,0 +1,54 @@
+[
+ {
+  "region": "korea",
+  "query": "시니어 스타트업 투자",
+  "title": "씨엔티테크·NXVP, 시니어 플랫폼 '시놀'에 프리A 투자 - 전자신문",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4VkxRc0Z2NjhPeWpGTlJTXzFqNUM1Y05UdEg0bkIwVVVzZTVpXzRhczczS2wwRDlsWmFwUTRMY1ppVW1tRGZMa2FUN01rdw?oc=5",
+  "source": "전자신문",
+  "published": "2026-12-23T01:21:13+00:00",
+  "index": 1,
+  "relevance": 8,
+  "category": "투자/M&A",
+  "summary": "시니어 플랫폼 '시놀'이 프리A 투자 유치에 성공하며 한국 시니어 디지털 플랫폼 시장이 본격 성장 국면에 접어들고 있다. 플랫폼 비즈니스 모델에 대한 VC의 관심 증가는 이 분야 창업 가능성을 시사한다.",
+  "korea_gap": "한국에 시놀 같은 통합 시니어 플랫폼이 아직 성숙하지 않으며, 북미·유럽의 선진 플랫폼 모델(예: Silvernest, Nextdoor Senior) 도입 기회 검토 필요"
+ },
+ {
+  "region": "japan",
+  "query": "介護 DX 新規",
+  "title": "【新機能リリース】「現場の手間を減らす」新たな機能を追加。介護職にも事務職にも歓迎される新機能「在庫管理」を、『介護施設DX』の標準機能としてリリースします！ - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SRExhYjlLZ2Fwb2ptT2UwbllUcFNtU0NnNTBMc19TMEpBQU5fV0ZyWEl0djN4dXR2ZmtVRm9HV1JoRmY0WFNqa3A2bEhISUdjMUM0OTFJQjZ0UDIwQkJiTG1MVU9yTklGSUk0?oc=5",
+  "source": "PR TIMES",
+  "published": "2026-12-23T04:42:08+00:00",
+  "index": 0,
+  "relevance": 7,
+  "category": "비즈니스모델",
+  "summary": "요양시설 DX 플랫폼에 재고 관리 기능을 표준 기능으로 추가 출시했다. 현장 행정 부담을 줄이는 간단한 기능으로 케어 직원과 사무직 모두에게 호응을 받고 있다.",
+  "korea_gap": "한국의 요양시설 대다수는 여전히 수기/엑셀 기반 운영이며, 현장 맞춤 DX 솔루션은 매우 부족한 상태"
+ },
+ {
+  "region": "japan",
+  "query": "ヘルスケア AI スタートアップ",
+  "title": "AIメンタルサポート、インパクトスタートアップ協会に加盟 - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZUpZZ29tOU9Ea1pzOXZrR3k4RE02Z1dVNlpkXy1uamhYZTZQY19vZEFlT0NvUDd1SENLdU5DeDZuQ05tUnlUTjJMSjh0Tm5JN3BDaHFUODBPX2d2RElNQ0V5Qm8zQXFZWng4?oc=5",
+  "source": "PR TIMES",
+  "published": "2026-12-23T04:25:57+00:00",
+  "index": 1,
+  "relevance": 6,
+  "category": "기술",
+  "summary": "AI 멘탈 헬스케어 스타트업이 임팩트 스타트업 협회에 가입했다. 고령층의 정신건강 지원을 AI로 구현하는 모델이 주목받고 있음을 시사한다.",
+  "korea_gap": "한국에서 시니어 대상 AI 기반 멘탈헬스 솔루션은 초기 단계이며, 성숙한 사례 발굴 필요"
+ },
+ {
+  "region": "korea",
+  "query": "에이지테크",
+  "title": "바이오메디·에이지테크·라이프케어…3대 특성화 모집단위 신설 - 한국일보",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ldWpUbFVIZWZ5ZzJod0thaU1OYUt5WWRvV21QUjdHMV92bnB2bmY0Ry0xYXk3RXc2ak5jbEo3M2h2UF85dmI0MFJFR0dERURKbXliaUZpUU41c25UcUZSTEpPckhqVE91VnZnaFR30gFzQVVfeXFMTVhFYl96N3V5VUdVbTVndG5OeTNjTW5yNWdqeEF2UlptbDAxamF6QnJ0RXZJNEprb1NIdXZvX2Q3Sk5xTERxVWxuZlBuT3drYmI2eXBTM21DRzZYYzJlcVpKa2hWZ0dKN3l5RnNLOEJDRnlmZw?oc=5",
+  "source": "한국일보",
+  "published": "2026-12-23T12:20:00+00:00",
+  "index": 0,
+  "relevance": 5,
+  "category": "정책/규제",
+  "summary": "대학교 내 에이지테크와 바이오메디 등 3대 특성화 모집단위가 신설되어 시니어 산업 인력 양성 기반이 확대되고 있다. 교육 체계 정비는 장기적 산업 기반 강화이나 직접적 비즈니스 기회는 제한적이다.",
+  "korea_gap": "한국에서도 에이지테크 관련 학과 신설이 추진 중이므로 아직 선발주자 우위 창업 기회는 제한적"
+ }
+]
