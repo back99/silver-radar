@@ -1,0 +1,28 @@
+[
+ {
+  "region": "korea",
+  "query": "AI 안부전화 돌봄",
+  "title": "AI 돌봄 현장 - 어르신 이상징후 판정 57%가 81%로, 70대 구한 돌봄로봇 아가야 119 - 한국공공정책신문",
+  "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8xRjdOaGVlLUlfSUN5QWF6Sk5vQzBmNFAtS0xnXzFUUXBkb2s5QjZIQzhaMXdGYngwb0N4cDhUMHpSVTQ?oc=5",
+  "source": "한국공공정책신문",
+  "published": "2027-01-01T12:20:54+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "기술",
+  "summary": "AI 기반 돌봄로봇이 어르신의 이상징후 판정 정확도를 57%에서 81%로 대幅 향상시켰으며, 실제 응급상황 구조 사례가 보고됨. 돌봄 현장에서의 AI 활용이 생명 보호 수준의 실질적 가치를 입증한 사례.",
+  "korea_gap": "돌봄로봇 기술 자체는 존재하나 의료급 판정 정확도와 응급 연동 시스템은 아직 초기 단계 - 고도화 비즈니스 모델 개발 기회 있음."
+ },
+ {
+  "region": "europe",
+  "query": "agetech startup Europe funding",
+  "title": "U.S. age tech draws more than $1 billion in startup funding - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlliR2d0Qmx3ZFcxTlhqR1F5R1ZDQXdHTy1fMzlKWWc0RGcxT0U4OGVpei1zYTZacVBab1hQQklfLTFOZ0p3SXhxTFl1NUlXamFqNVA3Y2ZCbGM3Rm4xQ2VxZGprVTNYaEZ2RGR3RXZkLUdGWGJPNkwwcUZUMXZzQnBLTzZvNUxzUkN6SWRaRkc?oc=5",
+  "source": "Traders Union",
+  "published": "2027-01-01T10:07:36+00:00",
+  "index": 0,
+  "relevance": 8,
+  "category": "투자/M&A",
+  "summary": "미국 에이지테크 스타트업이 2027년 기준 누적 10억 달러 이상의 펀딩을 유치했으며, 이는 시니어 헬스테크·케어테크 분야의 투자 열기를 반영한다. 구체적인 비즈니스 모델과 검증된 서비스 카테고리 파악이 필요한 참고 자료다.",
+  "korea_gap": "확인 필요 - 기사 제목만으로는 구체적 모델 파악 불가, 원문 검토 필요"
+ }
+]
